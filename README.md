@@ -1,7 +1,7 @@
 # Drafts on Two Clocks · engine
 
 Target-only baseline engine behind the judge adapter, plus the practice replay
-driver. Qwen2.5-1.5B FP16, greedy, exact against the single-request oracle.
+driver. Qwen2.5-1.5B FP16, greedy, exact against the single-request oracle....
 
 ## Layout
 
