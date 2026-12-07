@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.safetensors
+*.bin
+public-inputs.json
+results/baseline-only.json
+.env
